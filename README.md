@@ -31,3 +31,7 @@ cd glass && npm install && npm run build          # recompilar ../assets/glass.j
 ## Créditos
 
 El vidrio usa [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass), de bilalgursen (MIT).
+
+## Autor
+
+Rubén Elías Domínguez, estudiante de Irrigación en la Universidad Autónoma Chapingo.
