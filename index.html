@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rubén Elías Domínguez · Irrigación, drones y software de campo</title>
-<meta name="description" content="Rubén Elías Domínguez, ingeniería en irrigación (UACh Chapingo) y software de campo: apps que funcionan sin señal, riego FAO-56 y mapas con dron. Irapuato, Guanajuato.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rubén Elías Domínguez · Desarrollador de software</title>
+<meta name="description" content="Busco trabajo como desarrollador de software. Hago apps móviles, web, backend e IA aplicada. RanchUP y Nova ya están en App Store. Proyectos, código y CV.">
 <link rel="canonical" href="https://reliasdomi.com/">
 <meta name="facebook-domain-verification" content="ewkbqm7igt30v31rrxkhftr3qzgkql">
-<meta property="og:title" content="Rubén Elías Domínguez · Irrigación, drones y software de campo">
-<meta property="og:description" content="Ingeniería en irrigación y software para el campo mexicano.">
+<meta property="og:title" content="Rubén Elías Domínguez · Desarrollador de software">
+<meta property="og:description" content="Busco trabajo como desarrollador de software. Mira qué hice en RanchUP y Nova, el código abierto y mi CV.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://reliasdomi.com/">
-<meta property="og:image" content="https://reliasdomi.com/assets/hero-huerta.webp">
+<meta property="og:image" content="https://reliasdomi.com/assets/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#050807">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23050807'/%3E%3Cpath d='M50 20c14 18 21 29 21 38a21 21 0 0 1-42 0c0-9 7-20 21-38z' fill='%23c5f36b'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-huerta.webp" fetchpriority="high">
-<script type="module" src="assets/glass.js"></script>
+<link rel="stylesheet" href="assets/estilo.css">
+<script src="assets/sitio.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,7 +28,7 @@
   "url": "https://reliasdomi.com/",
   "email": "mailto:relias@reliasdomi.com",
   "telephone": "+52 443 895 0964",
-  "jobTitle": "Ingeniería en irrigación y desarrollo de software",
+  "jobTitle": "Desarrollador de software",
   "affiliation": {"@type": "CollegeOrUniversity", "name": "Universidad Autónoma Chapingo"},
   "address": {
     "@type": "PostalAddress",
@@ -39,261 +39,240 @@
   "sameAs": ["https://github.com/reliasdomi"]
 }
 </script>
-<style>
-/* Un solo mundo: noche de huerta. Negro verdoso, vidrio, una luz lima. Todo el material gráfico es real. */
-:root{
-  --bg:#050807; --core:#0b110e; --ink:#f1f5ef; --dim:rgba(241,245,239,.64);
-  --hair:rgba(255,255,255,.1); --glass:rgba(255,255,255,.05); --lime:#c5f36b; --amber:#ffb454;
-  --spring:cubic-bezier(.32,.72,0,1);
-  --pad:clamp(1rem,4vw,3.5rem);
-  color-scheme:dark;
-}
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font-family:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration:none}
-a:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:16px;top:12px;z-index:30;background:var(--lime);color:#0b1407;padding:.4rem .8rem;border-radius:99px}
-.wrap{max-width:1320px;margin:0 auto;padding-inline:var(--pad)}
-section{scroll-margin-top:5.5rem}
-
-/* nav isla */
-.island{position:fixed;top:1rem;left:50%;translate:-50% 0;z-index:20;display:flex;align-items:center;gap:clamp(.7rem,2.2vw,1.9rem);width:max-content;max-width:calc(100% - 1.5rem);
-  border-radius:99px;padding:.45rem .45rem .45rem 1.25rem;font-size:.9rem;
-  background:rgba(10,16,13,.6);box-shadow:inset 0 0 0 1px var(--hair),inset 0 1px 0 rgba(255,255,255,.12),0 20px 40px -20px rgba(0,0,0,.7);
-  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.island b{font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.island a.l{color:var(--dim);transition:color .4s var(--spring)}
-.island a.l:hover{color:var(--ink)}
-.island .go{background:var(--ink);color:var(--bg);border-radius:99px;padding:.4rem 1rem;font-weight:600;transition:transform .5s var(--spring)}
-.island .go:hover{transform:scale(.97)}
-
-/* piezas */
-.tag{display:inline-block;border-radius:99px;padding:.3rem .85rem;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
-  background:var(--glass);box-shadow:inset 0 0 0 1px var(--hair);color:var(--lime)}
-.btn{display:inline-flex;align-items:center;gap:.75rem;border-radius:99px;padding:.5rem .5rem .5rem 1.3rem;font-weight:600;font-size:.95rem;background:var(--lime);color:#0b1407;transition:transform .5s var(--spring)}
-.btn i{width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;font-style:normal;background:rgba(11,20,7,.14);transition:transform .5s var(--spring)}
-.btn:hover{transform:scale(.98)} .btn:hover i{transform:translate(3px,-2px) scale(1.06)}
-.btn.ghost{padding:.5rem 1.3rem;min-height:3.1rem;background:var(--glass);color:var(--ink);box-shadow:inset 0 0 0 1px var(--hair)}
-.phone{padding:6px;border-radius:34px;aspect-ratio:512/1099;flex:none;
-  background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.05));box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
-.phone img{width:100%;height:100%;object-fit:cover;border-radius:28px}
-
-/* hero */
-.hero{position:relative;padding:6.5rem 0 clamp(1.5rem,3vw,2.5rem);
-  background:
-    radial-gradient(55% 45% at 80% 32%,rgba(197,243,107,.10),transparent 70%),
-    linear-gradient(90deg,rgba(5,8,7,.9) 0%,rgba(5,8,7,.62) 45%,rgba(5,8,7,.3) 100%),
-    linear-gradient(180deg,rgba(5,8,7,.45),rgba(5,8,7,.15) 40%,var(--bg) 97%),
-    url(assets/hero-huerta.webp) center/cover}
-.hero .wrap{display:grid;gap:clamp(2rem,5vw,4rem)}
-.top{display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;align-items:center}
-.copy{display:grid;gap:1.5rem;justify-items:start;min-width:0}
-h1{font-size:clamp(2.7rem,7.4vw,6.2rem);font-weight:600;letter-spacing:-.045em;line-height:.94;text-wrap:balance}
-.copy p{font-size:clamp(1rem,1.6vw,1.2rem);color:var(--dim);max-width:44ch}
-.cta{display:flex;flex-wrap:wrap;gap:.75rem}
-.phones{display:flex;justify-content:center;align-items:center;min-width:0}
-.phones .phone{width:min(46%,250px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),0 40px 80px -20px rgba(0,0,0,.85),0 0 90px -30px rgba(197,243,107,.35)}
-.phones .phone:first-child{rotate:-6deg;margin-right:-9%;margin-top:9%}
-.phones .phone:last-child{rotate:4deg;z-index:1}
-.hud{display:grid;grid-template-columns:repeat(4,1fr);border-radius:24px;background:rgba(10,16,13,.55);
-  box-shadow:inset 0 0 0 1px var(--hair),inset 0 1px 0 rgba(255,255,255,.1);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.hud div{padding:1.1rem 1.4rem;border-left:1px solid var(--hair);font-size:.85rem;color:var(--dim);min-width:0}
-.hud div:first-child{border-left:0}
-.hud b{display:block;font-size:clamp(1.5rem,3vw,2.3rem);font-weight:600;letter-spacing:-.03em;color:var(--ink);line-height:1.1;font-variant-numeric:tabular-nums}
-.credit{font-size:.75rem;color:rgba(241,245,239,.45);justify-self:end;margin-top:-1rem}
-
-/* bento */
-.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem;padding-block:1rem clamp(3rem,7vw,6rem)}
-.card{border-radius:32px;padding:6px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--hair);min-width:0;display:grid}
-.inner{border-radius:26px;background:var(--core);box-shadow:inset 0 1px 0 rgba(255,255,255,.1);overflow:hidden;position:relative;display:grid;min-width:0}
-.txt{padding:1.6rem 1.6rem 0;display:grid;gap:.5rem;align-content:start}
-.txt small{color:var(--lime);font-size:.8rem;font-weight:500}
-h2{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:600;letter-spacing:-.03em;line-height:1.05}
-.txt p{color:var(--dim);font-size:.95rem;max-width:40ch}
-.mango{grid-column:span 7;grid-row:span 2}
-.mango .inner{min-height:580px;align-content:end;background:linear-gradient(180deg,rgba(5,8,7,0) 35%,rgba(5,8,7,.95) 88%),url(assets/mango-deteccion.webp) center/cover}
-.mango .txt{padding:1.8rem}
-.mango h2{font-size:clamp(2rem,4.4vw,3.6rem)}
-.inset{position:absolute;top:1.2rem;right:1.2rem;width:min(34%,210px);border-radius:18px;padding:4px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.inset img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
-.app{grid-column:span 5}
-.duo{display:flex;justify-content:center;gap:5%;height:240px;padding:1.4rem 1.4rem 0;overflow:hidden}
-.duo .phone{width:38%;height:max-content;transition:transform .8s var(--spring)}
-.app:hover .duo .phone{transform:translateY(-10px)}
-.yo{grid-column:span 4}
-.yo img{width:100%;aspect-ratio:1/.82;object-fit:cover}
-.yo .txt{padding:1.4rem 1.6rem 1.6rem}
-.vuelo{grid-column:span 8}
-.vuelo .inner{min-height:320px;align-content:center;background:linear-gradient(90deg,rgba(5,8,7,.96) 38%,rgba(5,8,7,.1) 85%),url(assets/mango-lidar.webp) right center/cover}
-.vuelo .txt{padding:1.8rem;max-width:27rem}
-.vuelo small{color:var(--amber)}
-
-/* más trabajo */
-.band{padding-block:0 clamp(3rem,7vw,6rem);display:grid;gap:2rem}
-.band>h2{font-size:clamp(2rem,4.6vw,3.6rem);letter-spacing:-.04em;max-width:16ch;text-wrap:balance}
-.rows{list-style:none;border-radius:32px;padding:6px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--hair)}
-.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:.5rem 2rem;align-items:center;padding:1.3rem 1.5rem;background:var(--core);border-top:1px solid var(--hair)}
-.rows li:first-child{border-top:0;border-radius:26px 26px 0 0}
-.rows li:last-child{border-radius:0 0 26px 26px}
-.rows h3{font-size:1.25rem;font-weight:600;letter-spacing:-.02em}
-.rows p{color:var(--dim);font-size:.95rem}
-.rows .lk{display:flex;flex-wrap:wrap;gap:.5rem}
-.rows .lk a{border-radius:99px;padding:.35rem .9rem;font-size:.85rem;font-weight:500;background:var(--glass);box-shadow:inset 0 0 0 1px var(--hair);transition:background .4s var(--spring),color .4s var(--spring)}
-.rows .lk a:hover{background:var(--lime);color:#0b1407}
-.how{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,4vw,3rem)}
-.how h3{font-size:1.3rem;font-weight:600;letter-spacing:-.02em;margin-bottom:.4rem}
-.how p{color:var(--dim);font-size:.95rem;max-width:34ch}
-
-/* contacto */
-.contact{padding-block:0 clamp(3rem,6vw,5rem)}
-.contact .card{display:block}
-.contact .inner{padding:clamp(1.5rem,5vw,4rem);gap:2.5rem;background:radial-gradient(60% 80% at 100% 0%,rgba(197,243,107,.1),transparent 70%),var(--core)}
-.mails{display:grid;gap:.2rem;justify-items:start}
-.mails a{font-size:clamp(1.6rem,5.6vw,4rem);font-weight:600;letter-spacing:-.04em;line-height:1.1;overflow-wrap:anywhere;transition:color .4s var(--spring)}
-.mails a:hover{color:var(--lime)}
-.legal{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.45rem 1.5rem;font-size:.9rem;border-top:1px solid var(--hair);padding-top:1.75rem}
-.legal dt{color:var(--dim)}
-.legal dd{overflow-wrap:anywhere}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem;padding-block:1.5rem 3rem;font-size:.8rem;color:var(--dim)}
-footer a{border-bottom:1px solid var(--hair)}
-footer a:hover{color:var(--lime)}
-
-/* un solo momento de movimiento: la entrada de la portada */
-@media (prefers-reduced-motion:no-preference){
-  @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-  @keyframes drift{from{translate:0 0}to{translate:0 -10px}}
-  .copy>*,.hud{animation:rise .9s var(--spring) both}
-  .copy>:nth-child(2){animation-delay:.08s}.copy>:nth-child(3){animation-delay:.16s}.copy>:nth-child(4){animation-delay:.24s}.hud{animation-delay:.4s}
-  .phones .phone{animation:drift 5s ease-in-out infinite alternate}
-  .phones .phone:last-child{animation-duration:6.5s;animation-delay:-2s}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-@media (max-width:820px){
-  .top{grid-template-columns:1fr}
-  .phones .phone{rotate:0deg!important;width:42%}
-  .phones .phone:first-child{margin-right:-4%}
-  .hud{grid-template-columns:1fr 1fr}
-  .hud div:nth-child(3){border-left:0}
-  .hud div:nth-child(n+3){border-top:1px solid var(--hair)}
-  .bento>*{grid-column:1/-1}
-  .mango .inner{min-height:440px}
-  .vuelo .inner{min-height:400px;align-content:end;background:linear-gradient(180deg,rgba(5,8,7,.1),rgba(5,8,7,.96) 70%),url(assets/mango-lidar.webp) center top/cover}
-  .rows li{grid-template-columns:1fr}
-  .how{grid-template-columns:1fr}
-  .legal{grid-template-columns:1fr;gap:.1rem}
-  .legal dd{margin-bottom:.7rem}
-  .island a.l:nth-of-type(n+2){display:none}
-  .hero{background:
-    linear-gradient(180deg,rgba(5,8,7,.78),rgba(5,8,7,.6) 45%,var(--bg) 97%),
-    url(assets/hero-huerta.webp) 70% center/cover}
-}
-</style>
 </head>
 <body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
+<a class="salto" href="#contenido">Saltar al contenido</a>
 
-<nav class="island" aria-label="Secciones">
-  <b>Rubén Elías</b>
-  <a class="l" href="#proyectos">Proyectos</a>
-  <a class="l" href="#mas">Más trabajo</a>
-  <a class="l" href="#enfoque">Enfoque</a>
-  <a class="go" href="#contacto">Contacto</a>
-</nav>
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Rubén Elías, inicio">
+    <svg viewBox="0 0 42 60" aria-hidden="true"><path d="M21 1c14 18 21 29 21 38a21 21 0 0 1-42 0C0 30 7 19 21 1z" fill="currentColor"/></svg>
+    <span>Rubén Elías</span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#ranchup">RanchUP</a>
+    <a href="#nova">Nova</a>
+    <a href="#mas">Más proyectos</a>
+    <a href="#ruben">Habilidades</a>
+    <a href="assets/Ruben-Elias-CV.pdf" download>CV</a>
+  </nav>
+  <details class="menu">
+    <summary>Menú</summary>
+    <div>
+    <a href="#ranchup">RanchUP</a>
+    <a href="#nova">Nova</a>
+    <a href="#mas">Más proyectos</a>
+    <a href="#ruben">Habilidades</a>
+    <a href="assets/Ruben-Elias-CV.pdf" download>Descargar CV</a>
+    </div>
+  </details>
+  <a class="btn chico" href="#contacto">Contacto</a>
+</header>
 
 <main id="contenido">
-  <section class="hero">
-    <div class="wrap">
-      <div class="top">
-        <div class="copy">
-          <span class="tag">Irrigación, drones e IA</span>
-          <h1>Tecnología que entiende el campo.</h1>
-          <p>Estudio Irrigación en Chapingo. Programo apps que funcionan sin señal, calculo el riego con física (FAO-56) y convierto vuelos de dron en mapas para decidir.</p>
-          <div class="cta"><a class="btn" href="#proyectos">Ver proyectos <i aria-hidden="true">↗</i></a><a class="btn ghost" href="#contacto">Escríbeme</a></div>
+
+  <section class="portada" id="inicio" aria-labelledby="titulo">
+    <div class="ancho">
+      <div class="texto">
+        <h1 id="titulo">Software que ya puedes descargar.</h1>
+        <p class="busco">Busco trabajo como desarrollador de software.</p>
+        <p>Soy Rubén Elías. Hago apps móviles, web, backend e IA aplicada. RanchUP y Nova ya están en App Store.</p>
+        <div class="acciones">
+          <a class="btn" href="#ranchup">Ver proyectos</a>
+          <a class="btn borde" href="assets/Ruben-Elias-CV.pdf" download>Descargar CV</a>
+          <a class="liga" href="#contacto">Escríbeme</a>
         </div>
-        <div class="phones">
-          <div class="phone"><img src="assets/nova-1.webp" alt="Nova: parcela dibujada sobre el mapa para pedir un servicio" width="500" height="1087"></div>
-          <div class="phone"><img src="assets/ru-hoy.webp" alt="RanchUP: pantalla Hoy con clima y pendientes del rancho" width="500" height="1087"></div>
-        </div>
+        <p class="nota">Español nativo, inglés B2. Estudio Ingeniería en Irrigación en la Universidad Autónoma Chapingo.</p>
       </div>
-      <div class="hud">
-        <div><b>52,499</b>árboles de mango contados</div>
-        <div><b>285 ha</b>voladas y mapeadas</div>
-        <div><b>150</b>bloques con su densidad</div>
-        <div><b>2 apps</b>RanchUP y Nova</div>
+      <div class="par">
+        <a class="uno" href="#ranchup"><b>RanchUP</b><span class="telefono"><img src="assets/ranchup-hoy.webp" alt="Pantalla Hoy de RanchUP en el rancho de ejemplo Los Nogales: clima y órdenes del día" width="770" height="1716" fetchpriority="high"></span></a>
+        <a class="dos" href="#nova"><b>Nova</b><span class="telefono"><img src="assets/nova-area.webp" alt="Pantalla Área de trabajo de Nova: una parcela de 24.42 hectáreas trazada sobre el mapa satelital" width="800" height="1739" fetchpriority="high"></span></a>
       </div>
-      <p class="credit">Fondo: foto de uno de mis vuelos, canal de riego junto a la huerta.</p>
     </div>
   </section>
 
-  <section id="proyectos" class="wrap bento">
-    <article class="card mango"><div class="inner">
-      <div class="inset"><img src="assets/mango-mapa.webp" alt="Mapa de los bloques de la huerta sobre imagen satelital" loading="lazy" width="1100" height="1100"></div>
-      <div class="txt"><small>Dron, LiDAR e IA</small><h2>Cada mango de la huerta, contado desde el aire.</h2><p>Un vuelo, 52,499 árboles ubicados con el contorno de su copa y un mapa por bloque con densidad, fallas y marco de plantación para diseñar el riego.</p></div>
-    </div></article>
-    <article class="card app"><div class="inner">
-      <div class="txt"><small>En producción</small><h2>RanchUP</h2><p>El rancho en el teléfono, con o sin señal. Vega te dice si hoy toca regar.</p></div>
-      <div class="duo"><div class="phone"><img src="assets/ru-vega.webp" alt="RanchUP: Vega responde si hay que regar el lote" loading="lazy" width="500" height="1087"></div><div class="phone"><img src="assets/ru-mapa.webp" alt="RanchUP: mapa de lotes sin conexión" loading="lazy" width="500" height="1087"></div></div>
-    </div></article>
-    <article class="card app"><div class="inner">
-      <div class="txt"><small>iPhone y iPad</small><h2>Nova</h2><p>Dibuja tu parcela, elige la dosis y pide fumigación con dron.</p></div>
-      <div class="duo"><div class="phone"><img src="assets/nova-2.webp" alt="Nova: pantalla de inicio" loading="lazy" width="500" height="1087"></div><div class="phone"><img src="assets/nova-3.webp" alt="Nova: preparar la aplicación y su dosis" loading="lazy" width="500" height="1087"></div></div>
-    </div></article>
-    <article class="card yo"><div class="inner">
-      <img src="assets/yo.webp" alt="Rubén sosteniendo un dron en campo" loading="lazy" width="460" height="460">
-      <div class="txt"><h2>Rubén Elías Domínguez</h2><p>Estudiante de Irrigación en la Universidad Autónoma Chapingo. Irapuato, Guanajuato.</p></div>
-    </div></article>
-    <article class="card vuelo"><div class="inner">
-      <div class="txt"><small>Altura de copa con LiDAR</small><h2>Vuelo, proceso y te entrego el mapa.</h2><p>Ortomosaico, conteo, altura de cada árbol y vigor del cultivo, listos para abrir en el teléfono o en QGIS.</p></div>
-    </div></article>
-  </section>
-
-  <section id="mas" class="wrap band">
-    <h2>Más trabajo, abierto para revisar.</h2>
-    <ul class="rows">
-      <li><h3>riego-calc</h3><p>Cuánta agua necesita un cultivo en México: Penman-Monteith, psicrometría corregida por altura y coeficientes de cultivo locales.</p>
-        <div class="lk"><a href="https://github.com/reliasdomi/riego-calc">Código</a></div></li>
-      <li><h3>Topografía CARmorelia</h3><p>Levantamiento con estación total y GPS diferencial publicado como web: nube de puntos 3D e inventario forestal georreferenciado.</p>
-        <div class="lk"><a href="https://reliasdomi.github.io/nube-puntos-CARmorelia/">Nube de puntos</a><a href="https://reliasdomi.github.io/CARmorelia-arboles-georreferenciados/">Censo de árboles</a></div></li>
-      <li><h3>FX Lab</h3><p>Guía de estadística con la calculadora Casio fx-991EX, pensada para usarse en iPad durante clase.</p>
-        <div class="lk"><a href="casio-fx991ex/">Abrir</a></div></li>
-    </ul>
-  </section>
-
-  <section id="enfoque" class="wrap band">
-    <h2>Cómo trabajo.</h2>
-    <ul class="how">
-      <li><h3>Sin señal, la app sigue funcionando</h3><p>En el campo mexicano la cobertura es la excepción. Todo se captura desconectado y se concilia después.</p></li>
-      <li><h3>Primero la física</h3><p>1 mm de error en la lámina son 10,000 litros por hectárea. Uso el modelo completo, no atajos.</p></li>
-      <li><h3>Del vuelo a la decisión</h3><p>Los datos de campo terminan en mapas que cualquiera puede abrir para decidir, no en archivos que nadie revisa.</p></li>
-    </ul>
-  </section>
-
-  <section id="contacto" class="wrap contact">
-    <div class="card"><div class="inner">
-      <div class="mails">
-        <span class="tag" style="margin-bottom:1rem">Contacto</span>
-        <a href="mailto:relias@reliasdomi.com">relias@reliasdomi.com</a>
-        <a href="tel:+524438950964">+52 443 895 0964</a>
+  <section class="ranchup" id="ranchup" aria-labelledby="t-ranchup">
+    <div class="ancho">
+      <div class="dicho">
+        <h2 id="t-ranchup">RanchUP lleva la cuenta de lo que cuesta cada terreno.</h2>
+        <div>
+          <p>Una empresa agrícola trabaja varios terrenos y su gente anota desde el campo, donde no siempre hay internet. Hice la app para iPhone y Android, el backend, el sitio y Vega, su asistente.</p>
+          <div class="acciones">
+            <a class="btn claro" href="https://ranchup.tech/">Conocer RanchUP</a>
+            <a class="liga" href="https://apps.apple.com/mx/app/ranchup/id6811971073">App Store</a>
+          </div>
+        </div>
       </div>
-      <div class="cta"><a class="btn" href="https://github.com/reliasdomi">GitHub @reliasdomi <i aria-hidden="true">↗</i></a><a class="btn ghost" href="mailto:al24206161@chapingo.mx">Correo Chapingo</a></div>
-      <dl class="legal">
+      <ol class="hilera" aria-label="Cuatro pantallas de RanchUP">
+        <li>
+          <div class="telefono"><img src="assets/ranchup-hoy.webp" alt="Pantalla Hoy de RanchUP: clima y dos órdenes de trabajo pendientes con responsable" loading="lazy" width="770" height="1716"></div>
+          <button type="button"><b>Hoy</b><span>Las órdenes del día, con su terreno y su responsable.</span></button>
+        </li>
+        <li>
+          <div class="telefono"><img src="assets/ranchup-bitacora.webp" alt="Pantalla Bitácora de RanchUP: 16 actividades por $24,600. La segunda es de San Ignacio Centro, por $450" loading="lazy" width="770" height="1716"><i style="top:41.88%;height:8.02%;left:3.73%;right:3.73%"></i></div>
+          <button type="button"><b>Bitácora</b><span>Alguien anota $450 en el terreno San Ignacio Centro.</span></button>
+        </li>
+        <li class="activa">
+          <div class="telefono"><img src="assets/ranchup-costos.webp" alt="Pantalla Costos de RanchUP. San Ignacio Centro: presupuesto $45,000, gastado $13,600 y saldo $31,400" loading="lazy" width="770" height="1716"><i style="top:28.24%;height:2.98%;left:5.64%;right:5.64%"></i></div>
+          <button type="button"><b>Costos</b><span>Ya va en la cuenta del terreno: $13,600 de $45,000.</span></button>
+        </li>
+        <li>
+          <div class="telefono"><img src="assets/ranchup-vega.webp" alt="Vega contesta cuánto se ha gastado en el ciclo del ajo: $13,600 en San Ignacio Centro, y quedan $31,400" loading="lazy" width="770" height="1716"><i style="top:43.45%;height:3.42%;left:8.87%;right:3.92%"></i></div>
+          <button type="button"><b>Vega, la asistente</b><span>Le preguntas cuánto llevas y contesta con lo anotado.</span></button>
+        </li>
+      </ol>
+      <p class="nota">Capturas reales del rancho de ejemplo Los Nogales. El trazo lima lo agregué para seguir el mismo gasto.</p>
+      <div class="caso">
+        <details open>
+          <summary><h3>Se guarda primero en el teléfono</h3></summary>
+          <p>Cada registro entra a una base local y después se sincroniza. El servidor da un comprobante por envío: si la red se corta y el teléfono repite, no se duplica. Lo que el servidor rechaza queda a la vista para corregirlo.</p>
+        </details>
+        <details open>
+          <summary><h3>Vega propone y la persona confirma</h3></summary>
+          <p>El modelo de lenguaje no escribe en la base. Prepara el registro, el servidor arma una vista previa y otra parte del código lo guarda cuando alguien la acepta. Hay pruebas automáticas para sus respuestas.</p>
+        </details>
+        <dl>
+          <dt>Tecnologías</dt><dd>Flutter y Dart, PowerSync, Supabase con PostgreSQL, Python con FastAPI, API de Anthropic, Docker y Astro.</dd>
+          <dt>Estado</dt><dd>Publicada en App Store. Android, en prueba cerrada.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="nova" id="nova" aria-labelledby="t-nova">
+    <div class="ancho">
+      <div class="mesa" data-paso="0">
+        <div class="telefono">
+          <img class="base" src="assets/nova-trazo.webp" alt="Pantalla Área de trabajo de Nova con una parcela de cuatro esquinas: 5.83 hectáreas" loading="lazy" width="800" height="1738">
+          <div class="capas viva-js"></div>
+        </div>
+      </div>
+      <div class="dicho">
+        <h2 id="t-nova">Nova encuentra un piloto de dron para tu terreno.</h2>
+        <p>Conseguir quien fumigue con dron es ir preguntando. En Nova marcas el terreno y la solicitud llega a un piloto verificado de tu zona. Hice las apps nativas, el panel web y el backend para NOVA, de Torreón.</p>
+        <ol class="ruta">
+          <li><button type="button" data-ir="0" aria-pressed="true"><b>Marca el terreno</b><span id="guia">Tocas las esquinas sobre el mapa y la app mide las hectáreas.</span></button></li>
+          <li><button type="button" data-ir="1" aria-pressed="false"><b>Arma la solicitud</b><span>Indicas la aplicación y los productos. No se cobra antes de que un piloto acepte.</span></button></li>
+          <li><button type="button" data-ir="2" aria-pressed="false"><b>Ponte de acuerdo</b><span>El piloto y tú se escriben dentro del servicio.</span></button></li>
+        </ol>
+        <div class="acciones">
+          <a class="btn claro" href="https://novaagro.mx/">Conocer Nova</a>
+          <a class="liga" href="https://apps.apple.com/mx/app/id6810842428">App Store</a>
+          <a class="liga" href="https://play.google.com/store/apps/details?id=mx.nova.agro">Google Play</a>
+        </div>
+        <p class="nota">Capturas reales con datos de ejemplo.<span class="viva-js"> Los puntos lima son de esta página.</span></p>
+      </div>
+      <div class="caso">
+        <details open>
+          <summary><h3>Un cálculo para iPhone, Android y web</h3></summary>
+          <p>Las hectáreas, el precio y los permisos se resuelven en la base de datos. Las tres solo muestran el resultado, y se prueban contra los mismos contratos de datos para que ninguna se desvíe.</p>
+        </details>
+        <details open>
+          <summary><h3>Dos respuestas al mismo tiempo</h3></summary>
+          <p>El piloto acepta justo cuando el cliente retira la solicitud. Solo una gana y la otra persona recibe el estado real. Repetir un intento no duplica la solicitud ni el cobro. Se prueba con dos conexiones que compiten.</p>
+        </details>
+        <dl>
+          <dt>Tecnologías</dt><dd>Swift y SwiftUI, Kotlin y Jetpack Compose, Next.js con React y TypeScript, PostgreSQL con PostGIS, Supabase y Stripe.</dd>
+          <dt>Estado</dt><dd>Publicada en App Store y Google Play.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div id="mas">
+  <section class="arboles" id="arboles" aria-labelledby="t-arboles">
+    <div class="texto">
+      <h2 id="t-arboles"><b>52<i>,</i>499</b> <span>árboles de mango</span></h2>
+      <p>Visión por computadora: entrené un modelo YOLO11 que contornea cada copa en fotos de dron, y con eso los conté.</p>
+      <p class="limite">En 989 árboles de prueba contó 3.9 % de más. Donde las copas se tocan, cerca de 20 % de menos.</p>
+      <details class="pliegue">
+        <summary>Cómo se midió</summary>
+        <p>Con 90 % de confianza, el conteo va de 51,674 a 53,044. De los 52,499, 49,469 están en 150 bloques que suman 285 hectáreas; los demás quedan fuera de bloque. Los 989 árboles de prueba no se usaron para entrenar. Un modelo previo propuso la mayoría de las marcas y después se revisaron, lo que favorece el resultado. Esa prueba se consultó cuatro veces mientras se mejoraba el modelo. F1 de 0.94. El 20 % de menos es aproximado, medido en 78 árboles, y el intervalo no lo incluye.</p>
+      </details>
+    </div>
+    <figure>
+      <img src="assets/modelo.avif" alt="Foto aérea de una huerta junto a un canal, con el contorno que dibujó el modelo en cada copa detectada" loading="lazy" width="1640" height="1443">
+      <figcaption>Salida del modelo: solo recorté y bajé el brillo. En naranja, las dudosas.</figcaption>
+    </figure>
+  </section>
+
+  <section class="proyectos ancho" id="proyectos" aria-labelledby="t-proyectos">
+    <div class="nube">
+      <a href="https://reliasdomi.com/nube-puntos-CARmorelia/" aria-label="Abrir la nube de puntos en 3D"><picture><source media="(max-width:760px)" srcset="assets/nube-movil.webp" width="960" height="700"><img src="assets/nube.webp" alt="Nube de puntos a color de un edificio de techo rojo rodeado de cipreses" loading="lazy" width="1700" height="1090"></picture></a>
+    </div>
+    <div>
+      <h2 id="t-proyectos">Esto lo puedes abrir, con su código.</h2>
+      <ul>
+        <li><p class="ligas"><a href="https://reliasdomi.com/nube-puntos-CARmorelia/">Nube de puntos en CARmorelia</a><a href="https://github.com/reliasdomi/nube-puntos-CARmorelia" aria-label="Código de la nube de puntos">Código</a></p><p>La de la imagen: 3.3 millones de puntos que giras y mides en 3D. Visor Potree.</p></li>
+        <li><p class="ligas"><a href="https://github.com/reliasdomi/drones-ia-agro-es">Curso de drones e IA</a><a href="https://github.com/reliasdomi/drones-ia-agro-es" aria-label="Código del curso de drones e IA">Código</a></p><p>Nueve notebooks de Python en español, con datos públicos.</p></li>
+        <li><p class="ligas"><a href="https://reliasdomi.com/CARmorelia-arboles-georreferenciados/">Censo de árboles</a><a href="https://github.com/reliasdomi/CARmorelia-arboles-georreferenciados" aria-label="Código del censo de árboles">Código</a></p><p>306 árboles de CARmorelia en un mapa web hecho con R y Leaflet, con especie, altura y estado de salud.</p></li>
+        <li><p class="ligas"><a href="https://reliasdomi.com/riego-calc/">riego-calc</a><a href="https://github.com/reliasdomi/riego-calc" aria-label="Código de riego-calc">Código</a></p><p>Calculadora web en JavaScript.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  </div>
+
+  <section class="ruben ancho" id="ruben" aria-labelledby="t-ruben">
+    <div class="yo">
+      <h2 id="t-ruben">Diseño, decido y pruebo; programo con ayuda de IA.</h2>
+      <p>Decido qué se construye y cómo se arma, y pruebo el resultado en los casos donde puede fallar. Vivo en Irapuato, Guanajuato.</p>
+      <div class="ficha">
+        <img src="assets/yo.webp" alt="Rubén sostiene un dron en alto con la mano" loading="lazy" width="460" height="454">
+        <dl>
+          <dt>Formación</dt><dd>Ingeniería en Irrigación, en curso. Universidad Autónoma Chapingo.</dd>
+          <dt>Idiomas</dt><dd>Español nativo, inglés B2.</dd>
+        </dl>
+      </div>
+    </div>
+    <dl class="sabe" aria-label="Habilidades">
+      <div><dt>Móvil</dt><dd>Flutter, SwiftUI, Jetpack Compose <span>RanchUP y Nova</span></dd></div>
+      <div><dt>Web</dt><dd>TypeScript, React, Next.js, Astro <span>Panel de Nova y sitio de RanchUP</span></dd></div>
+      <div><dt>Backend y datos</dt><dd>PostgreSQL, PostGIS, Supabase, Python, FastAPI, Docker <span>RanchUP, Vega y Nova</span></dd></div>
+      <div><dt>IA aplicada</dt><dd>Asistentes con modelos de lenguaje, visión con YOLO <span>Vega y conteo de árboles</span></dd></div>
+      <div><dt>Integraciones</dt><dd>Stripe, PowerSync, mapas, notificaciones push <span>Stripe en Nova, PowerSync y push en RanchUP, mapas en las dos</span></dd></div>
+    </dl>
+  </section>
+
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="ancho">
+      <div class="oferta">
+        <h2 id="t-contacto">¿Buscas desarrollador? Escríbeme.</h2>
+        <p>Cuéntame qué construye tu equipo y qué te falta. Te contesto yo.</p>
+        <ul>
+          <li><a href="mailto:relias@reliasdomi.com">relias@reliasdomi.com</a></li>
+          <li><a href="https://github.com/reliasdomi">github.com/reliasdomi</a></li>
+        </ul>
+        <a class="btn borde" href="assets/Ruben-Elias-CV.pdf" download>Descargar CV</a>
+        <p class="nota">También tomo encargos: apps a la medida y conteo de árboles en fotos de dron.</p>
+      </div>
+      <div class="panel">
+        <p class="sin-js">Escríbeme a <a href="mailto:relias@reliasdomi.com">relias@reliasdomi.com</a> y cuéntame de la vacante o del proyecto.</p>
+        <form class="con-js" id="forma">
+          <label for="empresa">Empresa o proyecto</label>
+          <input type="text" id="empresa" autocomplete="organization" maxlength="80">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="5" maxlength="1200" placeholder="El puesto, el equipo o lo que quieras preguntarme"></textarea>
+          <div class="acciones">
+            <a class="btn" id="enviar" href="mailto:relias@reliasdomi.com?subject=Para%20Rub%C3%A9n%20El%C3%ADas">Escribir el correo</a>
+            <button type="button" class="liga" id="copiar">Copiar mensaje</button>
+          </div>
+          <p class="nota">Se abre tu correo con el mensaje listo y tú lo mandas. Esta página no guarda lo que escribes.</p>
+        </form>
+        <p class="solo-lector" role="status" id="aviso"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="ancho">
+  <dl class="legal">
         <dt>Nombre</dt><dd>RUBEN ELIAS DOMINGUEZ</dd>
         <dt>RFC</dt><dd>EIDR060813SX0</dd>
         <dt>Ubicación</dt><dd>IRAPUATO, GUANAJUATO, MÉXICO</dd>
         <dt>Teléfono</dt><dd>+52 443 895 0964</dd>
         <dt>Correo</dt><dd>relias@reliasdomi.com</dd>
       </dl>
-    </div></div>
-  </section>
-</main>
-
-<footer class="wrap">
-  <span>© 2026 Rubén Elías Domínguez · Irapuato, Gto., México</span>
-  <span><a href="privacidad.html">Aviso de privacidad</a></span>
-</footer>
+  <p><span>© 2026 Rubén Elías Domínguez · Irapuato, Gto., México</span><span class="pie-ligas"><a href="tel:+524438950964">Llamar</a><a href="https://github.com/reliasdomi">GitHub</a><a href="mailto:al24206161@chapingo.mx">Correo Chapingo</a><a href="https://reliasdomi.com/casio-fx991ex/">FX Lab, guía de la fx-991EX</a><a href="https://reliasdomi.com/privacidad.html">Aviso de privacidad</a></span></p>
+</div></footer>
 </body>
 </html>
