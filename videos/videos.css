@@ -1,0 +1,29 @@
+/* Página de videos: usa los tokens de ../assets/estilo.css */
+.tope{display:flex;justify-content:space-between;align-items:center;padding-block:1.2rem}
+.entrada{padding-block:clamp(3rem,7vw,6rem) clamp(2.4rem,4vw,4rem)}
+.entrada h1{max-width:13ch;font-size:clamp(2.9rem,min(7.4vw,13vh),6.6rem)}
+.entrada p{margin-top:1.6rem;max-width:38rem;font-size:clamp(1.0625rem,1.5vw,1.3rem);color:var(--texto)}
+.pieza{padding-bottom:clamp(4rem,7vw,7rem)}
+.pieza video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0f1814;border-radius:clamp(10px,1.4vw,20px)}
+.dato{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 3rem;margin-top:1.6rem}
+.dato h2{font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.05}
+.dato p{color:var(--texto);max-width:34rem}
+.dato .nota{margin-top:.6rem;color:var(--hoja)}
+.credito{margin-top:.6rem;font-size:.94rem}
+.credito summary{cursor:pointer;padding-block:.7rem;color:var(--hoja)}
+.credito p{color:var(--hoja);overflow-wrap:anywhere}
+.cierre{padding-block:clamp(3rem,6vw,6rem);border-top:1px solid var(--linea)}
+.cierre h2{max-width:16ch}
+.cierre p{margin:1.4rem 0 1.8rem;max-width:34rem;font-size:1.15rem;color:var(--texto)}
+@media (max-width:760px){.dato{grid-template-columns:1fr}.pieza{padding-inline:0}.pieza video{border-radius:0}.dato{padding-inline:var(--margen)}}
+
+.reels{padding-bottom:clamp(4rem,7vw,7rem)}
+.reels .dato{margin:0 0 2rem}
+.reels ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.4vw,2.2rem)}
+.reels video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#0f1814;border-radius:clamp(10px,1.4vw,20px)}
+.reels h3{margin-top:1.1rem}
+.reels li p{margin-top:.4rem;color:var(--texto)}
+.reels li p b{color:var(--tinta);font-size:1.5rem;letter-spacing:-.02em}
+.reels>.nota{margin-top:1.8rem;max-width:44rem}
+.cierre .estudio{margin:2.4rem 0 0;font-size:1.0625rem}
+@media (max-width:760px){.reels .dato{padding-inline:0}.reels ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--margen)*-1);padding-inline:var(--margen);scroll-padding-inline:var(--margen)}.reels li{flex:0 0 72%;scroll-snap-align:start}}
