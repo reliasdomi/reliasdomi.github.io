@@ -15,6 +15,10 @@
 .cierre{padding-block:clamp(3rem,6vw,6rem);border-top:1px solid var(--linea)}
 .cierre h2{max-width:16ch}
 .cierre p{margin:1.4rem 0 1.8rem;max-width:34rem;font-size:1.15rem;color:var(--texto)}
+.chica{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.4rem 3rem;align-items:center}
+.chica .dato{grid-template-columns:1fr;gap:.7rem;margin-top:0}
+.chica .dato h2{font-size:clamp(1.35rem,2vw,1.75rem)}
+@media (max-width:760px){.pieza.chica{grid-template-columns:1fr;padding-inline:var(--margen)}.pieza.chica .dato{padding-inline:0}.pieza.chica video{border-radius:10px}}
 @media (max-width:760px){.dato{grid-template-columns:1fr}.pieza{padding-inline:0}.pieza video{border-radius:0}.dato{padding-inline:var(--margen)}}
 
 .reels{padding-bottom:clamp(4rem,7vw,7rem)}
