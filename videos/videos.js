@@ -2,9 +2,9 @@
 (function(){
 'use strict';
 var V={
-  campo:{t:'Lo que explicas en el mostrador, en un video.',b:'Tu cliente lo ve en WhatsApp y llega sabiendo qué necesita. Estudio Ingeniería en Irrigación en Chapingo: entiendo lo técnico y tú revisas los datos antes de publicar.',o:['reels','ranchup','nova','aguacate'],a:'Idea de video para nuestra empresa'},
-  apps:{t:'Que entiendan tu app antes de descargarla.',b:'Un video corto con tus pantallas reales y una sola idea clara. También programo apps, así que entiendo lo que hiciste.',o:['ranchup','nova','reels','aguacate'],a:'Video para nuestra app'},
-  agencias:{t:'Tú vendes la campaña. Yo hago el video.',b:'Animación y edición para los clientes de tu agencia. Entrego con tu marca, en horizontal y vertical.',o:['ranchup','nova','reels','aguacate'],h:'¿Tienes un video atorado?',i:'Mándame el brief y te contesto con precio y fecha de entrega.',a:'Video para un cliente de la agencia'}
+  campo:{t:'Lo que explicas en el mostrador, en un video.',b:'Tu cliente lo ve en WhatsApp y llega sabiendo qué necesita. Estudio Ingeniería en Irrigación en Chapingo: entiendo lo técnico y tú revisas los datos antes de publicar.',o:['reels','ranchup','nova','humor','aguacate'],a:'Idea de video para nuestra empresa'},
+  apps:{t:'Que entiendan tu app antes de descargarla.',b:'Un video corto con tus pantallas reales y una sola idea clara. También programo apps, así que entiendo lo que hiciste.',o:['ranchup','nova','reels','humor','aguacate'],a:'Video para nuestra app'},
+  agencias:{t:'Tú vendes la campaña. Yo hago el video.',b:'Animación y edición para los clientes de tu agencia. Entrego con tu marca, en horizontal y vertical.',o:['ranchup','nova','reels','humor','aguacate'],h:'¿Tienes un video atorado?',i:'Mándame el brief y te contesto con precio y fecha de entrega.',a:'Video para un cliente de la agencia'}
 };
 var d=document,k=new URLSearchParams(location.search).get('para');
 if(k&&Object.prototype.hasOwnProperty.call(V,k)){

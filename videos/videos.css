@@ -31,3 +31,9 @@
 .reels>.nota{margin-top:1.8rem;max-width:44rem}
 .cierre .estudio{margin:2.4rem 0 0;font-size:1.0625rem}
 @media (max-width:760px){.reels .dato{padding-inline:0}.reels ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--margen)*-1);padding-inline:var(--margen);scroll-padding-inline:var(--margen)}.reels li{flex:0 0 72%;scroll-snap-align:start}}
+
+/* humor: texto a la izquierda y dos verticales a la derecha */
+.humor{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem 3rem;align-items:center}
+.humor .dato{grid-template-columns:1fr;margin:0}
+.humor ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:760px){.humor{grid-template-columns:minmax(0,1fr)}}
