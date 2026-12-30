@@ -120,6 +120,16 @@ function ve(n){ if(n===0&&paso===0&&hecha){hecha=false;marcadas=[]} paso=n; arma
 rutas.forEach(function(r){r.addEventListener('click',function(){ve(+r.dataset.ir)})});
 if('IntersectionObserver' in window){var io2=new IntersectionObserver(function(e){if(e[0].isIntersecting){arma();io2.disconnect()}},{rootMargin:'900px'});io2.observe(mesa)}else arma();
 
+/* ---------- videos: se mueven solo mientras se ven; con menos movimiento o ahorro de datos queda la portada fija ---------- */
+var clips=$$('.tiras video'), ahorra=navigator.connection&&navigator.connection.saveData;
+if('IntersectionObserver' in window&&!ahorra){
+  var io3=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting&&!calma.matches){var p=e.target.play();if(p)p.catch(function(){})}else e.target.pause();
+  })},{threshold:.35});
+  clips.forEach(function(v){v.muted=true;io3.observe(v)});
+  calma.addEventListener('change',function(){if(calma.matches)clips.forEach(function(v){v.pause()})});
+}
+
 /* ---------- casos: en celular las decisiones quedan plegadas; en pantallas grandes, abiertas y fijas ---------- */
 var angosta=matchMedia('(max-width:760px)');
 function pliega(){$$('.caso details').forEach(function(x){x.open=!angosta.matches;var s=$('summary',x);if(angosta.matches)s.removeAttribute('tabindex');else s.tabIndex=-1})}
